@@ -1,9 +1,7 @@
-pandas
+﻿pandas
 numpy
 matplotlib
 seaborn
 plotly
+streamlit
 sqlalchemy
-requests
-scipy
-jupyter
